@@ -5,7 +5,7 @@ Hi, I'm Prabavathi!
 ---
 
 ## 🛠️ Skills
-- 📊 *Tools:* Excel, Power BI, Tableau
+- 📊 *Tools:* Excel, Power BI
 - 💻 *Languages:* Python, SQL
 - 📈 *Expertise:* Data Cleaning, Visualization, Analysis
 
